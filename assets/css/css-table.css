@@ -1,0 +1,53 @@
+.table-1{
+    color: white;
+    text-shadow: 3px 3px 3px black;
+    font-size: 20px;
+    text-align: center;
+    width: 500px;
+    height: 300px;
+    border: 5px solid black;
+    background: yellowgreen url(../images/junk.jpg) center no-repeat;
+}
+
+.table-1 th{
+    border:4px dashed blue;
+}
+
+.table-1 td{
+    border: 3px dotted red;
+}
+.empty-cell, .empty-cell th, .empty-cell td{
+     border: 1px solid black;
+    
+}
+.empty-cell{
+    width:40%;
+    height: 200px;
+    empty-cells:hide;
+}
+
+.border-collapse, .border-collapse th, .border-collapse td{
+  border: 1px solid black;
+}
+    
+ 
+.border-collapse{
+     width:40%;
+    height: 200px;
+    empty-cells:hide;
+    border-collapse:collapse;
+}
+
+.border-spacing, .border-spacing th, .border-spacing td{
+  border: 1px solid black;
+}
+    
+ 
+.border-spacing{
+     width:40%;
+    height: 200px;
+    empty-cells:hide;
+    border-spacing: 15px 30px;
+}
+   
+ 

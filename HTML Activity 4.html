@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Activity 4</title>
+</head>
+
+<body>
+    <h1>Please fill this survey form</h1>
+    <form action="" method="get">
+        <table>
+            <tr>
+                <td>
+                    <label for="first-name">First Name:</label>
+                    <input type="text" name="First" id="first-name">
+                </td>
+                <td>
+                    <label for="min">MI:</label>
+                    <input type="text" name="mi" id="mi" size="3">
+                </td>
+                <td>
+                    <label for="Last-name">Last Name:</label>
+                    <input type="text" name="Last-name" id="Last-name">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="city">City:</label>
+                    <input type="text" name="city" id="city">
+                </td>
+                <td>
+                    <label for="state">State:</label>
+                    <input type="text" name="state" id="state">
+                </td>
+                <td>
+                    <label for="zip-code">Zip Code:</label>
+                    <input type="number" name="zip-code" id="zip-code">
+                </td>
+            </tr>
+        </table>
+
+    </form>
+    <br>
+    <p>Choose a Sport:</p>
+    <input type="checkbox" name="sport" id="basketball" value="Basketball">
+    <label for="basketball">Basketball</label>
+    <input type="checkbox" name="sport" id="foodball" value="foodball">
+    <label for="foodball">Football</label>
+    <input type="checkbox" name="sport" id="hockey" value="hockey">
+    <label for="hockey">Hockey</label>
+    <br>
+    <p>Choose a year:</p>
+    <input type="radio" name="year" id="freshman" value="freshman">
+    <label for="freshman">Freshman</label>
+    <input type="radio" name="year" id="sophomore" value="sophomore">
+    <label for="sophomore">Sophomore</label>
+    <input type="radio" name="year" id="junior" value="junior">
+    <label for="junior">Junior</label>
+    <input type="radio" name="year" id="senior" value="senior">
+    <label for="senior">Senior</label>
+    <br>
+    <p>Chooseyour favorite food:</p>
+    <select name="food" id="food" multiple>
+        <option value="chips">Chips</option>
+        <option value="pizza">Pizza</option>
+        <option value="nachos">Nachos</option>
+        <option value="hidden"></option>
+    </select>
+    <br>
+    <br>
+    <textarea name="comments" id="" comments placeholder="Please let us know your comments" cols="20"
+        rows="5"></textarea>
+    <br>
+    <input type="submit" name="btn_submit" value="Send it">
+    <input type="submit" name="btn_submit" value="Clear it">
+</body>
+
+</html>

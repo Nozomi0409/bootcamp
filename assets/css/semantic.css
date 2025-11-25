@@ -1,0 +1,35 @@
+body{
+    font-family: Arial,sans-serif;
+    margin: 0;
+}
+
+header,nav,section,article,aside,footer{
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+}
+
+header{
+    background: #f2f2f2;
+}
+nav{
+    background: #e3e3e3;
+}
+section{
+    width: 60%;
+    display: inline-block;
+    vertical-align: top;
+    /* used to align top with the other elements */
+}
+
+aside{
+    width: 33%;
+    display: inline-block;
+    vertical-align: top;
+    background: #f7f7f7;
+}
+footer{
+    background: #333;
+    color: white;
+    text-align: center;
+}

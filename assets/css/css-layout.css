@@ -1,0 +1,12 @@
+.float-left{
+    border: 1px solid red;
+    float: left;
+}
+.float-right{
+    border: 1px solid blue;
+    float:right;
+}
+.clear-none{
+    border: 1px solid green;
+    clear: both;
+}

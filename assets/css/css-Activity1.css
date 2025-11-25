@@ -1,0 +1,35 @@
+.table-1{
+    border: 3px solid black;
+    text-align: center;
+    font-weight: bold;
+    width: 1000px;
+    height: 20px;
+    border-collapse: collapse;
+}
+
+.table-1 .th{
+    color: white;
+    background-color:salmon;
+    height: 50px;
+}
+.tr1, .tr3, .tr5{
+    color: black;
+    background-color: lightsalmon;
+}
+
+.tr2,.tr4{
+    color: black;
+    background-color: white;
+}
+
+.photo img{
+    width: 35px;
+    height: 35px;
+    background-position: center center;
+}
+ .email{
+    color: blue;
+}
+.na{
+    color: black;
+}

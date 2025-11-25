@@ -1,0 +1,47 @@
+li{
+    background-color: skyblue;
+}
+
+/* Universal Selector */
+*{
+    color: red;
+}
+/* Element Selector */
+p{
+    background-color: blueviolet;
+}
+
+/* Class Selector */
+.joe{
+    background-color: darkcyan;
+}
+.tamura{
+    color: white;
+}
+
+/* Id Selector */
+#important-style{
+    background-color: gold;
+}
+
+/* CSS Rules */
+
+#more-priority{
+    background-color: aqua;
+}
+h3{
+    background-color: seagreen;
+}
+
+.priority{
+    background-color: salmon;
+}
+
+h3{
+    background-color: fuchsia;
+}
+
+/* parent-child relationship */
+ol li span a{
+    background-color: lawngreen;
+}

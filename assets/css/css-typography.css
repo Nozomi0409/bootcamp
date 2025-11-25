@@ -1,0 +1,88 @@
+body{
+    background-color: black;
+}
+*{
+    color: white;
+}
+
+.color-name{
+    color: white;
+}
+.color-rgb{
+    color: rgb(255,255,255);
+}
+.color-rgba{
+    color:rgba(255,255,255,.3);
+}
+.color-hexcode{
+    color: #ffffff;
+}
+.opacity{
+    color: red;
+    opacity: .5;
+}
+
+.font-style-normal{
+    font-style: normal;
+}
+
+.font-style-italic{
+    font-style: italic;
+}
+
+.font-style-oblique{
+    font-style:oblique;
+}
+.text-uppercase{
+    text-transform:uppercase;
+}
+
+
+.text-lowercase{
+    text-transform: lowercase;
+}
+
+.text-capitalize{
+    text-transform: capitalize;
+}
+
+.text-overline{
+    text-decoration:overline;
+}
+
+.text-line-through{
+    text-decoration:line-through;
+}
+
+.text-underline{
+    text-decoration: underline;
+}
+
+.text-align-left{
+    text-align: left;
+}
+
+.text-align-right{
+    text-align: right;
+}
+
+.text-align-center{
+    text-align: center;
+}
+
+.text-shadow{
+    text-shadow: 3px 5px 3px red;
+    /* h-shadow v-shadow blur-radius color */
+}
+
+.text-indent{
+    text-indent: 50px; 
+    /* px,%,em, note that em is just twice of default size,most browsers, use 16px as default. */
+}
+
+.letter-spacing{
+    letter-spacing: 10px;
+}
+.word-spacing{
+    word-spacing: 15px;
+}

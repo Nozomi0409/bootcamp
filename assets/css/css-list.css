@@ -1,0 +1,28 @@
+.unordered-list{
+    list-style-type: square; /*none, disc, circle, square*/
+}
+
+.ordered-list{
+    list-style-type: lower-alpha; /*decimal, lower-alpha, upper-alpha, lower-roman, upper-roman */
+}
+
+.outside{
+    background-color: magenta;
+    list-style-position: outside; /*default*/
+}
+.outside li{
+    background-color: rgba(255,255,255, .5);
+}
+.inside{
+    background-color: magenta;
+    /*list-style-position: inside;
+    list-style: upper-roman;*/
+    list-style: upper-roman inside; /*shorthand*/
+}
+.inside li{
+    background-color: rgba(255,255,255, .5);
+}
+.list-shorthand{
+    list-style: upper-alpha inside;
+    background-color: yellowgreen;
+}
